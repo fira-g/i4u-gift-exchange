@@ -1,3 +1,22 @@
-{"name":"christmas-identity","private":true,"type":"module","engines":{"node":">=20.19"},
-"scripts":{"start":"node src/server.js","dev":"node --watch src/server.js","test":"node --test --test-force-exit test"},
-"dependencies":{"dotenv":"^16.4.7","express":"^5.0.1","express-rate-limit":"^7.5.0","helmet":"^8.0.0","mongoose":"^9.13.6","socket.io":"^4.8.1"}}
+{
+  "name": "christmas-identity",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "build": "echo 'No build step required for this JavaScript backend'",
+    "test": "node --test --test-force-exit test"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.0.1",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "mongoose": "^9.13.6",
+    "socket.io": "^4.8.1"
+  }
+}
